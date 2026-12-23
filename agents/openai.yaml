@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧片段定位"
+  short_description: "按剧批量定位 Facebook 素材的原剧集数与时间，导出引用曲线和明细"
+  default_prompt: "使用 $drama-locator 读取这个 Excel 中的 Facebook 视频链接和剧名，批量定位原剧集数及起止时间，每部剧导出一张引用曲线图，并生成 Excel 明细。"
